@@ -1,12 +1,12 @@
-# Página OnlyFans - Sofia Metes🖤 Latina Cutie
+# Página OnlyFans - Nia Cruz 🖤 Latina Cutie
 
 Esta é uma página OnlyFans personalizada gerada automaticamente.
 
 ## Configurações Atuais:
-- Modelo: Sofia Metes🖤 Latina Cutie (@Sofia Metes)
+- Modelo: Nia Cruz 🖤 Latina Cutie (@niacruzxo)
 - Preço do Pack: R$ 1,00
-- Total de Imagens: 30
-- Total de Vídeos: 43
+- Total de Imagens: 740
+- Total de Vídeos: 809
 - Tipo de Projeto: hugo
 
 ## Como usar:
@@ -14,4 +14,4 @@ Esta é uma página OnlyFans personalizada gerada automaticamente.
 2. A página está totalmente funcional
 3. Edite conforme necessário
 
-Gerado em: 06/09/2025, 20:22:22
+Gerado em: 06/09/2025, 21:15:53
